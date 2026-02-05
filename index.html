@@ -22,7 +22,6 @@
         flex-direction: column;
         justify-content: center;
         padding: 4rem 2rem;
-        opacity: 0;
         transform: translateY(30px);
         transition: all 0.8s ease-out;
       }
@@ -319,122 +318,16 @@
       </div>
     </section>
 
-    <section id="key-features" class="section">
-      <div class="max-w-7xl mx-auto">
-        <h2 class="text-5xl font-bold mb-8 text-center">🤸 서비스 주요 기능</h2>
-        <p class="text-center text-slate-600 text-lg mb-20 max-w-3xl mx-auto">일상을 기록하는 모든 순간에 함께합니다</p>
-
-        <div class="space-y-24">
-          <!-- 위치와 함께 기록 -->
-          <div class="grid grid-cols-1 md:grid-cols-2 items-center">
-            <div class="order-2 md:order-1">
-              <div class="flex items-start gap-4 mb-6">
-                <div class="text-4xl">📍</div>
-                <div class="flex-1">
-                  <h3 class="text-2xl font-bold mb-3 text-emerald-600">간편한 기록</h3>
-                  <p class="text-slate-600 leading-relaxed mb-3">
-                    메타데이터(시간·위치)가 자동으로 채워집니다.
-                  </p>
-                  <p class="text-sm text-slate-500">어디에서 어떤 일이 있었는지가 자연스럽게 기억으로 이어집니다.</p>
-                </div>
-              </div>
-            </div>
-            <div class="order-1 md:order-2 px-20">
-              <div class="glass p-1 shadow-xl rotate-1 py-10">
-                <div class="bg-slate-100 rounded-2xl aspect-[9/19] w-full max-w-[300px] sm:max-w-[320px] mx-auto flex items-center justify-center overflow-hidden">
-                  <video controls class="w-full h-full object-cover">
-                    <source src="videos/metadata-recording1.mp4" type="video/mp4" />
-                  </video>
-                </div>
-              </div>
-            </div>
-          </div>
-
-          <!-- 시간 순서로 정리 -->
-          <div class="grid grid-cols-1 md:grid-cols-2 gap-8 items-center">
-            <div class="glass p-4 shadow-xl -rotate-1">
-              <div class="bg-slate-100 rounded-lg aspect-video flex items-center justify-center overflow-hidden">
-                <video controls class="w-full h-full object-cover">
-                  <source src="videos/personal-recording.mp4" type="video/mp4" />
-                </video>
-              </div>
-            </div>
-            <div>
-              <div class="flex items-start gap-4 mb-6">
-                <div class="text-4xl">⏰</div>
-                <div class="flex-1">
-                  <h3 class="text-2xl font-bold mb-3 text-emerald-600">개인 기록 작성</h3>
-                  <p class="text-slate-600 leading-relaxed mb-3">나만의 기록을 자유롭게 작성하고 꾸밀 수 있어요.</p>
-                  <p class="text-sm text-slate-500">
-                    위치가 없는 메모도 함께 묶여 하나의 하루 이야기처럼 볼 수 있어요.
-                  </p>
-                </div>
-              </div>
-            </div>
-          </div>
-
-          <!-- 자유로운 템플릿 -->
-          <div class="grid grid-cols-1 md:grid-cols-2 gap-8 items-center">
-            <div class="order-2 md:order-1">
-              <div class="flex items-start gap-4 mb-6">
-                <div class="text-4xl">🗓️</div>
-                <div class="flex-1">
-                  <h3 class="text-2xl font-bold mb-3 text-amber-600">
-                    다양한 조회 방식
-                  </h3>
-                  <p class="text-slate-600 leading-relaxed mb-3">
-                    월별 → 일별 → 타임라인 → 상세 페이지 순으로 탐색
-                  </p>
-                </div>
-              </div>
-            </div>
-            <div class="order-1 md:order-2">
-              <div class="glass p-4 shadow-xl rotate-1">
-                <div class="bg-slate-100 rounded-lg aspect-video flex items-center justify-center overflow-hidden">
-                  <video controls class="w-full h-full object-cover">
-                    <source src="videos/view-navigation.mp4" type="video/mp4" />
-                  </video>
-                </div>
-              </div>
-            </div>
-          </div>
-
-          <!-- 함께 만드는 기록 -->
-          <div class="grid grid-cols-1 md:grid-cols-2 gap-8 items-center">
-            <div class="glass p-4 shadow-xl -rotate-1">
-              <div class="bg-slate-100 rounded-lg aspect-video flex items-center justify-center overflow-hidden">
-                <video controls class="w-full h-full object-cover">
-                  <source src="videos/group-collaboration.mp4" type="video/mp4" />
-                </video>
-              </div>
-            </div>
-            <div>
-              <div class="flex items-start gap-4 mb-6">
-                <div class="text-4xl">👥</div>
-                <div class="flex-1">
-                  <h3 class="text-2xl font-bold mb-3 text-teal-600">그룹 공동 작성</h3>
-                  <p class="text-slate-600 leading-relaxed mb-3">
-                    링크로 지인을 초대해 함께 기록을 만들어요.
-                  </p>
-                  <p class="text-sm text-slate-500">개인 기록과 그룹 기록은 명확히 구분돼요.</p>
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
     <section id="demo" class="section bg-emerald-50/80">
       <div class="max-w-7xl mx-auto">
-        <h2 class="text-5xl font-bold mb-8 text-center">Service Demo</h2>
+        <h2 class="text-5xl font-bold mb-8 text-center">서비스 주요 기능</h2>
         <p class="text-center text-slate-600 text-lg mb-20 max-w-3xl mx-auto">
-          실제 사용 시나리오를 통해 ITTDA의 핵심 기능을 경험해보세요
+          실제 사용 시나리오를 통해 서비스 주요 기능을 경험해보세요
         </p>
 
         <div class="space-y-24 max-w-6xl mx-auto">
           <!-- 메타데이터를 사용해서 기록 (간편한 기록) -->
-          <div class="grid grid-cols-1 lg:grid-cols-[0.9fr_1.1fr] gap-6 items-center">
+          <div class="grid grid-cols-1 lg:grid-cols-[0.9fr_1.1fr] gap-6 items-center animate__animated" data-animation="animate__fadeIn">
             <div class="lg:justify-self-end">
               <div class="flex items-center gap-3">
                 <span class="text-emerald-600 text-2xl">📸</span>
@@ -457,7 +350,7 @@
           </div>
 
           <!-- 개인 기록 작성 -->
-          <div class="grid grid-cols-1 lg:grid-cols-[0.9fr_1.1fr] gap-6 items-center">
+          <div class="grid grid-cols-1 lg:grid-cols-[0.9fr_1.1fr] gap-6 items-center animate__animated" data-animation="animate__fadeIn">
             <div class="lg:order-2">
               <div class="flex items-center gap-3">
                 <span class="text-emerald-600 text-2xl">✍️</span>
@@ -468,7 +361,7 @@
                 <p class="text-slate-500">사진·태그·감정 등을 원하는 방식으로 남깁니다.</p>
               </div>
             </div>
-            <div class="flex lg:justify-start lg:order-1">
+            <div class="flex lg:justify-end lg:order-1">
               <div class="glass p-5 shadow-xl">
                 <div class="bg-slate-100 rounded-2xl aspect-[9/19] w-full max-w-[360px] overflow-hidden">
                   <video controls class="w-full h-full object-cover">
@@ -480,7 +373,7 @@
           </div>
 
           <!-- 다양한 조회 방식 -->
-          <div class="grid grid-cols-1 lg:grid-cols-[0.9fr_1.1fr] gap-6 items-center">
+          <div class="grid grid-cols-1 lg:grid-cols-[0.9fr_1.1fr] gap-6 items-center animate__animated" data-animation="animate__fadeIn">
             <div class="lg:justify-self-end">
               <div class="flex items-center gap-3">
                 <span class="text-emerald-600 text-2xl">🗓️</span>
@@ -503,7 +396,7 @@
           </div>
 
           <!-- 그룹 공동 작성 -->
-          <div class="grid grid-cols-1 lg:grid-cols-[0.9fr_1.1fr] gap-6 items-center">
+          <div class="grid grid-cols-1 lg:grid-cols-[0.9fr_1.1fr] gap-6 items-center animate__animated" data-animation="animate__fadeIn">
             <div class="lg:order-2">
               <div class="flex items-center gap-3">
                 <span class="text-teal-600 text-2xl">👥</span>
@@ -514,7 +407,7 @@
                 <p class="text-slate-500">각자의 기억이 하나의 기록으로 합쳐집니다.</p>
               </div>
             </div>
-            <div class="flex lg:justify-start lg:order-1">
+            <div class="flex lg:justify-end lg:order-1">
               <div class="glass p-5 shadow-xl">
                 <div class="bg-slate-100 rounded-2xl aspect-[9/19] w-full max-w-[360px] overflow-hidden">
                   <video controls class="w-full h-full object-cover">
@@ -528,26 +421,27 @@
 
         <!-- 다양한 UI -->
         <div class="mt-24">
-            <h3 class="text-3xl font-bold mb-12 text-center text-emerald-600">다양한 UI로 기록 탐색</h3>
-            <div class="grid grid-cols-1 md:grid-cols-3 gap-10">
-              <!-- 마이페이지 통계 -->
-              <div class="glass p-6">
-                <h4 class="text-lg font-bold mb-4 flex items-center gap-2">
-                  <span class="text-amber-600">📊</span>
-                  마이페이지 통계
-                </h4>
-                <div class="bg-slate-100 rounded-lg aspect-[3/4] flex items-center justify-center overflow-hidden">
-                  <img src="images/ui-mypage.png" alt="마이페이지 통계 화면" class="w-full h-full object-cover" />
-                </div>
+          <h3 class="text-3xl font-bold mb-12 text-center text-emerald-600">다양한 UI로 기록 탐색</h3>
+          <div class="grid grid-cols-1 lg:grid-cols-[1.4fr_1fr] gap-10 items-start">
+            <!-- 마이페이지 통계 -->
+            <div class="glass p-6">
+              <h4 class="text-lg font-bold mb-4 flex items-center gap-2">
+                <span class="text-amber-600">📊</span>
+                마이페이지 통계
+              </h4>
+              <div class="bg-white rounded-xl aspect-[16/6] flex items-center justify-center overflow-hidden p-3">
+                <img src="images/ui-mypage.png" alt="마이페이지 통계 화면" class="w-full h-full object-contain" />
               </div>
+            </div>
 
+            <div class="space-y-8">
               <!-- 검색 화면 -->
               <div class="glass p-6">
                 <h4 class="text-lg font-bold mb-4 flex items-center gap-2">
                   <span class="text-teal-600">🔍</span>
                   검색 화면
                 </h4>
-                <div class="bg-slate-100 rounded-lg aspect-[3/4] flex items-center justify-center overflow-hidden">
+                <div class="bg-slate-100 rounded-xl aspect-[3/4] flex items-center justify-center overflow-hidden">
                   <img src="images/ui-search.jpg" alt="검색 화면" class="w-full h-full object-cover" />
                 </div>
               </div>
@@ -558,19 +452,20 @@
                   <span class="text-red-600">🗺️</span>
                   지도 화면
                 </h4>
-                <div class="bg-slate-100 rounded-lg aspect-[3/4] flex items-center justify-center overflow-hidden">
+                <div class="bg-slate-100 rounded-xl aspect-[3/4] flex items-center justify-center overflow-hidden">
                   <img src="images/ui-map.jpg" alt="지도 화면" class="w-full h-full object-cover" />
                 </div>
               </div>
             </div>
           </div>
         </div>
+        </div>
       </div>
     </section>
 
     <section id="engineering" class="section">
       <div class="max-w-6xl mx-auto">
-        <h2 class="text-5xl font-bold mb-16 text-center gradient-text">Engineering Challenge</h2>
+        <h2 class="text-5xl font-bold mb-16 text-center gradient-text">고민과 개선 과정</h2>
         <div class="space-y-12">
           <div class="glass p-8">
             <h3 class="text-xl font-bold mb-4 flex items-center gap-2">
@@ -578,30 +473,23 @@
               왜 블록 단위 편집인가?
             </h3>
             <p class="text-slate-700 mb-4">
-              전체 필드 편집은 동시 수정 충돌 가능성이 높습니다. 블록 단위 락(Lock)을 통해 여러 명이 동시에 서로 다른
-              정보를 편집하는 최적의 환경을 구축했습니다.
+              공동 편집은 세 단계를 분리했습니다. stream으로 화면을 즉시 반영하고, Lock+Heartbeat로 편집 소유권을
+              유지하며, 최종 저장은 patch로 변경분만 반영합니다.
             </p>
-            <div class="grid grid-cols-2 md:grid-cols-4 gap-4">
-              <div class="bg-slate-100 p-3 rounded text-center text-xs">Text Block</div>
-              <div class="bg-slate-100 p-3 rounded text-center text-xs">Image Block</div>
-              <div class="bg-slate-100 p-3 rounded text-center text-xs">Map Block</div>
-              <div class="bg-slate-100 p-3 rounded text-center text-xs">Emotion Block</div>
-            </div>
-          </div>
-          <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
-            <div class="glass p-6">
-              <h4 class="font-bold text-emerald-600 mb-2">Lock + Heartbeat 구조</h4>
-              <p class="text-sm text-slate-600">
-                Race Condition 방지를 위해 편집 시 락을 점유하고, 주기적인 Heartbeat로 세션을 유지합니다. DB 부하를
-                줄이기 위해 Patch 방식으로 최종 저장을 처리합니다.
-              </p>
-            </div>
-            <div class="glass p-6">
-              <h4 class="font-bold text-teal-600 mb-2">왜 CRDT가 아닌가?</h4>
-              <p class="text-sm text-slate-600">
-                동시 타이핑보다 "누가 어디를 고치는지" 시각적으로 아는 것이 중요했습니다. 현재의 Lock 구조로도 충분한
-                협업 경험을 제공하며 복잡도를 낮췄습니다.
-              </p>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mt-6">
+              <div class="bg-slate-100/70 rounded-xl p-5">
+                <h4 class="font-bold text-emerald-600 mb-2">Lock + Heartbeat 구조</h4>
+                <p class="text-sm text-slate-600">
+                  Race Condition 방지를 위해 편집 시 락을 점유하고, 주기적인 Heartbeat로 세션을 유지합니다. DB 부하를
+                  줄이기 위해 Patch 방식으로 최종 저장을 처리합니다.
+                </p>
+              </div>
+              <div class="bg-slate-100/70 rounded-xl p-5">
+                <h4 class="font-bold text-teal-600 mb-2">왜 CRDT가 아닌가?</h4>
+                <p class="text-sm text-slate-600">
+                  CRDT는 동시 타이핑에 최적입니다. 우리는 “누가 어디를 고치는지”가 더 중요해 Lock 구조를 선택했습니다.
+                </p>
+              </div>
             </div>
           </div>
 
@@ -660,15 +548,29 @@
 
     <section id="future" class="section">
       <div class="max-w-6xl mx-auto">
-        <h2 class="text-5xl font-bold mb-8 text-center">Beyond the Horizon</h2>
+        <h2 class="text-5xl font-bold mb-8 text-center">앞으로 개선할 점</h2>
         <p class="text-center text-slate-600 text-lg mb-20 max-w-3xl mx-auto">더 나은 서비스를 위해 개선하고자 하는 것들</p>
 
-        <div class="space-y-6">
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
           <div class="flex items-center gap-6 glass p-6">
             <div class="bg-red-50 text-red-600 p-3 rounded-full font-bold text-sm whitespace-nowrap">Performance</div>
             <div>
               <h4 class="font-bold mb-1">이미지 로드 최적화</h4>
               <p class="text-sm text-slate-600">서버 컴포넌트(RSC)를 통한 흐름 간소화 및 스토리지 캐싱 처리</p>
+            </div>
+          </div>
+          <div class="flex items-center gap-6 glass p-6">
+            <div class="bg-amber-50 text-amber-600 p-3 rounded-full font-bold text-sm whitespace-nowrap">Reliability</div>
+            <div>
+              <h4 class="font-bold mb-1">In-Memory 기반 인프라 고도화</h4>
+              <p class="text-sm text-slate-600">인메모리 데이터의 Redis 이관 및 분산 락(Mutex) 정교화</p>
+            </div>
+          </div>
+          <div class="flex items-center gap-6 glass p-6">
+            <div class="bg-emerald-100 text-emerald-600 p-3 rounded-full font-bold text-sm whitespace-nowrap">Experience</div>
+            <div>
+              <h4 class="font-bold mb-1">웹 접근성 및 복구 시스템</h4>
+              <p class="text-sm text-slate-600">피드백 기반 접근성 개선 및 삭제 기록 복원 기능 도입</p>
             </div>
           </div>
           <div class="flex items-center gap-6 glass p-6">
@@ -681,22 +583,8 @@
           <div class="flex items-center gap-6 glass p-6">
             <div class="bg-amber-50 text-amber-600 p-3 rounded-full font-bold text-sm whitespace-nowrap">Reliability</div>
             <div>
-              <h4 class="font-bold mb-1">In-Memory 기반 인프라 고도화</h4>
-              <p class="text-sm text-slate-600">인메모리 데이터의 Redis 이관 및 분산 락(Mutex) 정교화</p>
-            </div>
-          </div>
-          <div class="flex items-center gap-6 glass p-6">
-            <div class="bg-amber-50 text-amber-600 p-3 rounded-full font-bold text-sm whitespace-nowrap">Reliability</div>
-            <div>
               <h4 class="font-bold mb-1">동시 이벤트 충돌 방지</h4>
               <p class="text-sm text-slate-600">동시 편집 시나리오에서 충돌을 더욱 견고하게 방지</p>
-            </div>
-          </div>
-          <div class="flex items-center gap-6 glass p-6">
-            <div class="bg-emerald-100 text-emerald-600 p-3 rounded-full font-bold text-sm whitespace-nowrap">Experience</div>
-            <div>
-              <h4 class="font-bold mb-1">웹 접근성 및 복구 시스템</h4>
-              <p class="text-sm text-slate-600">피드백 기반 접근성 개선 및 삭제 기록 복원 기능 도입</p>
             </div>
           </div>
           <div class="flex items-center gap-6 glass p-6">
