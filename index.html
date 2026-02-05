@@ -326,23 +326,25 @@
 
         <div class="space-y-24">
           <!-- 위치와 함께 기록 -->
-          <div class="grid grid-cols-1 md:grid-cols-2 gap-8 items-center">
+          <div class="grid grid-cols-1 md:grid-cols-2 items-center">
             <div class="order-2 md:order-1">
               <div class="flex items-start gap-4 mb-6">
                 <div class="text-4xl">📍</div>
                 <div class="flex-1">
-                  <h3 class="text-2xl font-bold mb-3 text-emerald-600">위치와 함께 기록할 수 있어요</h3>
+                  <h3 class="text-2xl font-bold mb-3 text-emerald-600">간편한 기록</h3>
                   <p class="text-slate-600 leading-relaxed mb-3">
-                    지도를 보면서 장소에 핀을 찍고, 그 순간의 기록을 남길 수 있어요.
+                    메타데이터(시간·위치)가 자동으로 채워집니다.
                   </p>
                   <p class="text-sm text-slate-500">어디에서 어떤 일이 있었는지가 자연스럽게 기억으로 이어집니다.</p>
                 </div>
               </div>
             </div>
-            <div class="order-1 md:order-2">
-              <div class="glass p-4 shadow-xl rotate-1">
-                <div class="bg-slate-100 rounded-lg aspect-video flex items-center justify-center overflow-hidden">
-                  <img src="images/feature-map.jpg" alt="지도 기록 기능" class="w-full h-full object-cover" />
+            <div class="order-1 md:order-2 px-20">
+              <div class="glass p-1 shadow-xl rotate-1 py-10">
+                <div class="bg-slate-100 rounded-2xl aspect-[9/19] w-full max-w-[300px] sm:max-w-[320px] mx-auto flex items-center justify-center overflow-hidden">
+                  <video controls class="w-full h-full object-cover">
+                    <source src="videos/metadata-recording1.mp4" type="video/mp4" />
+                  </video>
                 </div>
               </div>
             </div>
@@ -352,15 +354,17 @@
           <div class="grid grid-cols-1 md:grid-cols-2 gap-8 items-center">
             <div class="glass p-4 shadow-xl -rotate-1">
               <div class="bg-slate-100 rounded-lg aspect-video flex items-center justify-center overflow-hidden">
-                <img src="images/feature-timeline.jpg" alt="타임라인 기능" class="w-full h-full object-cover" />
+                <video controls class="w-full h-full object-cover">
+                  <source src="videos/personal-recording.mp4" type="video/mp4" />
+                </video>
               </div>
             </div>
             <div>
               <div class="flex items-start gap-4 mb-6">
                 <div class="text-4xl">⏰</div>
                 <div class="flex-1">
-                  <h3 class="text-2xl font-bold mb-3 text-emerald-600">하루의 기록을 시간 순서로 정리해줘요</h3>
-                  <p class="text-slate-600 leading-relaxed mb-3">하루 동안 남긴 기록들이 타임라인으로 자동 정리돼요.</p>
+                  <h3 class="text-2xl font-bold mb-3 text-emerald-600">개인 기록 작성</h3>
+                  <p class="text-slate-600 leading-relaxed mb-3">나만의 기록을 자유롭게 작성하고 꾸밀 수 있어요.</p>
                   <p class="text-sm text-slate-500">
                     위치가 없는 메모도 함께 묶여 하나의 하루 이야기처럼 볼 수 있어요.
                   </p>
@@ -373,13 +377,13 @@
           <div class="grid grid-cols-1 md:grid-cols-2 gap-8 items-center">
             <div class="order-2 md:order-1">
               <div class="flex items-start gap-4 mb-6">
-                <div class="text-4xl">🗂️</div>
+                <div class="text-4xl">🗓️</div>
                 <div class="flex-1">
                   <h3 class="text-2xl font-bold mb-3 text-amber-600">
-                    기록 목적에 맞게 자유롭게 글 템플릿을 만들 수 있어요
+                    다양한 조회 방식
                   </h3>
                   <p class="text-slate-600 leading-relaxed mb-3">
-                    날짜, 태그, 평점, 이미지 등 원하는 필드와 함께 자유롭게 기록을 남길 수 있어요.
+                    월별 → 일별 → 타임라인 → 상세 페이지 순으로 탐색
                   </p>
                 </div>
               </div>
@@ -387,7 +391,9 @@
             <div class="order-1 md:order-2">
               <div class="glass p-4 shadow-xl rotate-1">
                 <div class="bg-slate-100 rounded-lg aspect-video flex items-center justify-center overflow-hidden">
-                  <img src="images/feature-template.jpg" alt="템플릿 커스터마이징 기능" class="w-full h-full object-cover" />
+                  <video controls class="w-full h-full object-cover">
+                    <source src="videos/view-navigation.mp4" type="video/mp4" />
+                  </video>
                 </div>
               </div>
             </div>
@@ -397,16 +403,18 @@
           <div class="grid grid-cols-1 md:grid-cols-2 gap-8 items-center">
             <div class="glass p-4 shadow-xl -rotate-1">
               <div class="bg-slate-100 rounded-lg aspect-video flex items-center justify-center overflow-hidden">
-                <img src="images/feature-collaboration.jpg" alt="협업 기능" class="w-full h-full object-cover" />
+                <video controls class="w-full h-full object-cover">
+                  <source src="videos/group-collaboration.mp4" type="video/mp4" />
+                </video>
               </div>
             </div>
             <div>
               <div class="flex items-start gap-4 mb-6">
                 <div class="text-4xl">👥</div>
                 <div class="flex-1">
-                  <h3 class="text-2xl font-bold mb-3 text-teal-600">기록을 함께 만들 수 있어요</h3>
+                  <h3 class="text-2xl font-bold mb-3 text-teal-600">그룹 공동 작성</h3>
                   <p class="text-slate-600 leading-relaxed mb-3">
-                    링크로 지인을 초대해 각자의 기억을 통해 하나의 기록을 작성하여 공유할 수 있어요.
+                    링크로 지인을 초대해 함께 기록을 만들어요.
                   </p>
                   <p class="text-sm text-slate-500">개인 기록과 그룹 기록은 명확히 구분돼요.</p>
                 </div>
@@ -424,66 +432,102 @@
           실제 사용 시나리오를 통해 ITTDA의 핵심 기능을 경험해보세요
         </p>
 
-        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
+        <div class="space-y-24 max-w-6xl mx-auto">
           <!-- 메타데이터를 사용해서 기록 (간편한 기록) -->
-          <div class="glass p-6">
-            <h3 class="text-xl font-bold mb-3 flex items-center gap-3">
-              <span class="text-emerald-600 text-2xl">📸</span>
-              간편한 기록
-            </h3>
-            <p class="text-slate-600 text-sm mb-5">메타데이터(시간·위치)가 자동으로 채워집니다</p>
-            <div class="bg-slate-100 rounded-2xl aspect-[9/19] w-full overflow-hidden shadow-md">
-              <video controls class="w-full h-full object-cover">
-                <source src="videos/metadata-recording1.mp4" type="video/mp4" />
-              </video>
+          <div class="grid grid-cols-1 lg:grid-cols-[0.9fr_1.1fr] gap-6 items-center">
+            <div class="lg:justify-self-end">
+              <div class="flex items-center gap-3">
+                <span class="text-emerald-600 text-2xl">📸</span>
+                <h3 class="text-2xl font-bold text-emerald-700">간편한 기록</h3>
+              </div>
+              <div class="mt-4 space-y-2 text-slate-600">
+                <p>메타데이터(시간·위치)가 자동으로 채워집니다.</p>
+                <p class="text-slate-500">사진만 올리면 기본 정보가 바로 기록돼요.</p>
+              </div>
+            </div>
+            <div class="flex lg:justify-start">
+              <div class="glass p-5 shadow-xl">
+                <div class="bg-slate-100 rounded-2xl aspect-[9/19] w-full max-w-[360px] overflow-hidden">
+                  <video controls class="w-full h-full object-cover">
+                    <source src="videos/metadata-recording1.mp4" type="video/mp4" />
+                  </video>
+                </div>
+              </div>
             </div>
           </div>
 
           <!-- 개인 기록 작성 -->
-          <div class="glass p-6">
-            <h3 class="text-xl font-bold mb-3 flex items-center gap-3">
-              <span class="text-emerald-600 text-2xl">✍️</span>
-              개인 기록 작성
-            </h3>
-            <p class="text-slate-600 text-sm mb-5">나만의 기록을 자유롭게 작성하고 꾸밀 수 있어요</p>
-            <div class="bg-slate-100 rounded-2xl aspect-[9/19] w-full overflow-hidden shadow-md">
-              <video controls class="w-full h-full object-cover">
-                <source src="videos/personal-recording.mp4" type="video/mp4" />
-              </video>
+          <div class="grid grid-cols-1 lg:grid-cols-[0.9fr_1.1fr] gap-6 items-center">
+            <div class="lg:order-2">
+              <div class="flex items-center gap-3">
+                <span class="text-emerald-600 text-2xl">✍️</span>
+                <h3 class="text-2xl font-bold text-emerald-700">개인 기록 작성</h3>
+              </div>
+              <div class="mt-4 space-y-2 text-slate-600">
+                <p>나만의 기록을 자유롭게 작성하고 꾸밀 수 있어요.</p>
+                <p class="text-slate-500">사진·태그·감정 등을 원하는 방식으로 남깁니다.</p>
+              </div>
+            </div>
+            <div class="flex lg:justify-start lg:order-1">
+              <div class="glass p-5 shadow-xl">
+                <div class="bg-slate-100 rounded-2xl aspect-[9/19] w-full max-w-[360px] overflow-hidden">
+                  <video controls class="w-full h-full object-cover">
+                    <source src="videos/personal-recording.mp4" type="video/mp4" />
+                  </video>
+                </div>
+              </div>
             </div>
           </div>
 
           <!-- 다양한 조회 방식 -->
-          <div class="glass p-6">
-            <h3 class="text-xl font-bold mb-3 flex items-center gap-3">
-              <span class="text-emerald-600 text-2xl">🗓️</span>
-              다양한 조회 방식
-            </h3>
-            <p class="text-slate-600 text-sm mb-5">월별 → 일별 → 타임라인 → 상세 페이지 순으로 탐색</p>
-            <div class="bg-slate-100 rounded-2xl aspect-[9/19] w-full overflow-hidden shadow-md">
-              <video controls class="w-full h-full object-cover">
-                <source src="videos/view-navigation.mp4" type="video/mp4" />
-              </video>
+          <div class="grid grid-cols-1 lg:grid-cols-[0.9fr_1.1fr] gap-6 items-center">
+            <div class="lg:justify-self-end">
+              <div class="flex items-center gap-3">
+                <span class="text-emerald-600 text-2xl">🗓️</span>
+                <h3 class="text-2xl font-bold text-emerald-700">다양한 조회 방식</h3>
+              </div>
+              <div class="mt-4 space-y-2 text-slate-600">
+                <p>월별 → 일별 → 타임라인 → 상세 페이지 순으로 탐색합니다.</p>
+                <p class="text-slate-500">필요한 기록을 빠르게 찾아볼 수 있어요.</p>
+              </div>
+            </div>
+            <div class="flex lg:justify-start">
+              <div class="glass p-5 shadow-xl">
+                <div class="bg-slate-100 rounded-2xl aspect-[9/19] w-full max-w-[360px] overflow-hidden">
+                  <video controls class="w-full h-full object-cover">
+                    <source src="videos/view-navigation.mp4" type="video/mp4" />
+                  </video>
+                </div>
+              </div>
             </div>
           </div>
 
           <!-- 그룹 공동 작성 -->
-          <div class="glass p-6">
-            <h3 class="text-xl font-bold mb-3 flex items-center gap-3">
-              <span class="text-teal-600 text-2xl">👥</span>
-              그룹 공동 작성
-            </h3>
-            <p class="text-slate-600 text-sm mb-5">링크로 지인을 초대해 함께 기록을 만들어요</p>
-            <div class="bg-slate-100 rounded-2xl aspect-[9/19] w-full overflow-hidden shadow-md">
-              <video controls class="w-full h-full object-cover">
-                <source src="videos/group-collaboration.mp4" type="video/mp4" />
-              </video>
+          <div class="grid grid-cols-1 lg:grid-cols-[0.9fr_1.1fr] gap-6 items-center">
+            <div class="lg:order-2">
+              <div class="flex items-center gap-3">
+                <span class="text-teal-600 text-2xl">👥</span>
+                <h3 class="text-2xl font-bold text-emerald-700">그룹 공동 작성</h3>
+              </div>
+              <div class="mt-4 space-y-2 text-slate-600">
+                <p>링크로 지인을 초대해 함께 기록을 만들어요.</p>
+                <p class="text-slate-500">각자의 기억이 하나의 기록으로 합쳐집니다.</p>
+              </div>
+            </div>
+            <div class="flex lg:justify-start lg:order-1">
+              <div class="glass p-5 shadow-xl">
+                <div class="bg-slate-100 rounded-2xl aspect-[9/19] w-full max-w-[360px] overflow-hidden">
+                  <video controls class="w-full h-full object-cover">
+                    <source src="videos/group-collaboration.mp4" type="video/mp4" />
+                  </video>
+                </div>
+              </div>
             </div>
           </div>
         </div>
 
-          <!-- 다양한 UI -->
-          <div class="mt-24">
+        <!-- 다양한 UI -->
+        <div class="mt-24">
             <h3 class="text-3xl font-bold mb-12 text-center text-emerald-600">다양한 UI로 기록 탐색</h3>
             <div class="grid grid-cols-1 md:grid-cols-3 gap-10">
               <!-- 마이페이지 통계 -->
