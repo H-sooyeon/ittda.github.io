@@ -623,6 +623,101 @@
       document.querySelectorAll(".section").forEach((section) => {
         observer.observe(section);
       });
+
+      // 슬라이드 네비게이션 (PPT 스타일)
+      const sections = Array.from(document.querySelectorAll(".section"));
+      let isScrollLocked = false;
+      const SCROLL_LOCK_MS = 900;
+      const EDGE_GAP = 8;
+
+      const isInteractiveTarget = (target) => {
+        return Boolean(target.closest("a, button, input, textarea, select, label, video, summary, details"));
+      };
+
+      const getCurrentIndex = () => {
+        const marker = window.scrollY + window.innerHeight * 0.25;
+        for (let i = sections.length - 1; i >= 0; i -= 1) {
+          const top = sections[i].offsetTop;
+          const bottom = top + sections[i].offsetHeight;
+          if (marker >= top + EDGE_GAP && marker < bottom - EDGE_GAP) {
+            return i;
+          }
+        }
+        return 0;
+      };
+
+      const scrollToIndex = (index) => {
+        if (index < 0 || index >= sections.length) return;
+        isScrollLocked = true;
+        sections[index].scrollIntoView({ behavior: "smooth", block: "start" });
+        window.setTimeout(() => {
+          isScrollLocked = false;
+        }, SCROLL_LOCK_MS);
+      };
+
+      const getActiveSection = () => sections[getCurrentIndex()];
+
+      const isSectionScrollable = (section) => section.offsetHeight > window.innerHeight + EDGE_GAP;
+
+      const canScrollDownInSection = (section) => {
+        const sectionBottom = section.offsetTop + section.offsetHeight;
+        return window.scrollY + window.innerHeight < sectionBottom - EDGE_GAP;
+      };
+
+      const canScrollUpInSection = (section) => {
+        const sectionTop = section.offsetTop;
+        return window.scrollY > sectionTop + EDGE_GAP;
+      };
+
+      const handleWheel = (event) => {
+        if (isScrollLocked) {
+          event.preventDefault();
+          return;
+        }
+        if (Math.abs(event.deltaY) < 8) return;
+        const current = getCurrentIndex();
+        const section = sections[current];
+        if (isSectionScrollable(section)) {
+          if (event.deltaY > 0 && canScrollDownInSection(section)) return;
+          if (event.deltaY < 0 && canScrollUpInSection(section)) return;
+        }
+        event.preventDefault();
+        if (event.deltaY > 0) {
+          scrollToIndex(current + 1);
+        } else {
+          scrollToIndex(current - 1);
+        }
+      };
+
+      const handleKeydown = (event) => {
+        if (isInteractiveTarget(event.target)) return;
+        if (event.code !== "Space") return;
+        const current = getCurrentIndex();
+        const section = sections[current];
+        if (isSectionScrollable(section)) {
+          if (!event.shiftKey && canScrollDownInSection(section)) return;
+          if (event.shiftKey && canScrollUpInSection(section)) return;
+        }
+        event.preventDefault();
+        if (event.shiftKey) {
+          scrollToIndex(current - 1);
+        } else {
+          scrollToIndex(current + 1);
+        }
+      };
+
+      const handleClick = (event) => {
+        if (isScrollLocked) return;
+        if (isInteractiveTarget(event.target)) return;
+        const current = getCurrentIndex();
+        const section = sections[current];
+        if (isSectionScrollable(section) && canScrollDownInSection(section)) return;
+        scrollToIndex(current + 1);
+      };
+
+      document.addEventListener("wheel", handleWheel, { passive: false });
+      document.addEventListener("keydown", handleKeydown);
+      document.addEventListener("click", handleClick);
     </script>
   </body>
 </html>
