@@ -201,8 +201,7 @@
             </div>
             <h3 class="text-2xl font-bold mb-4">프라이빗 하지 못한 기록</h3>
             <p class="text-slate-600 text-base leading-relaxed">
-              "계정을 혼동하여 '우리만의 추억'을 올려야 할 곳에 '불특정 다수'를 대상으로 포스팅하는 실수가 발생할 수
-              있습니다."
+              "계정을 혼동하여 '우리'의 추억을 '불특정 다수'에게 공개하게 될 수 있습니다."
             </p>
           </div>
         </div>
@@ -214,15 +213,15 @@
         <h2 class="text-5xl font-bold mb-8 text-center">핵심 가치</h2>
         <p class="text-center text-slate-600 text-lg mb-20 max-w-3xl mx-auto">ITTDA가 추구하는 기록의 새로운 패러다임</p>
 
-        <div class="grid grid-cols-1 md:grid-cols-3 gap-10">
+        <div class="grid grid-cols-1 md:grid-cols-6 gap-10">
           <!-- 함께한 경험을 하나의 기록으로 -->
-          <div class="glass p-8 relative overflow-hidden group">
+          <div class="glass p-8 relative overflow-hidden group md:col-span-2">
             <div
               class="absolute top-0 right-0 w-40 h-40 bg-emerald-400/15 rounded-full blur-3xl group-hover:bg-emerald-100 transition-all"
             ></div>
             <div class="relative">
               <div class="text-5xl mb-6">🤝</div>
-              <h3 class="text-2xl font-bold mb-4 text-emerald-600">
+              <h3 class="min-h-[72px] text-2xl font-bold mb-4 text-emerald-600 leading-snug">
                 함께한 경험을
                 <br />
                 하나의 기록으로 묶습니다
@@ -238,35 +237,71 @@
           </div>
 
           <!-- 기록의 진입 장벽을 낮춥니다 -->
-          <div class="glass p-8 relative overflow-hidden group">
+          <div class="glass p-8 relative overflow-hidden group md:col-span-2">
             <div
               class="absolute top-0 right-0 w-40 h-40 bg-emerald-400/15 rounded-full blur-3xl group-hover:bg-emerald-400/25 transition-all"
             ></div>
             <div class="relative">
               <div class="text-5xl mb-6">🚀</div>
-              <h3 class="text-2xl font-bold mb-4 text-emerald-600">
+              <h3 class="min-h-[72px] text-2xl font-bold mb-4 text-emerald-600 leading-snug">
                 기록의 진입 장벽을
                 <br />
                 낮춥니다
               </h3>
               <div class="space-y-3 text-sm text-slate-600 leading-relaxed">
                 <p>
-                  이미지, 태그, 감정, 표 등
-                  <span class="text-slate-700 font-semibold">나만의 기록 템플릿</span>
+                  사진의 메타데이터를 읽어
+                  <span class="text-slate-700 font-semibold">기록을 자동으로 채웁니다</span>
                 </p>
-                <p>이미지 속 정보(위치·시간)를 그대로 가져와 채워주는 자동 완성 시스템</p>
+                <p>입력 없이도 기본 정보가 채워져 기록 부담을 줄입니다</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- 프라이빗 기록함 -->
+          <div class="glass p-8 relative overflow-hidden group md:col-span-2">
+            <div
+              class="absolute top-0 right-0 w-40 h-40 bg-emerald-400/15 rounded-full blur-3xl group-hover:bg-emerald-400/25 transition-all"
+            ></div>
+            <div class="relative">
+              <div class="text-5xl mb-6">🔒</div>
+              <h3 class="min-h-[72px] text-2xl font-bold mb-4 text-emerald-600 leading-snug">Private 기록함</h3>
+              <div class="space-y-3 text-sm text-slate-600 leading-relaxed">
+                <p>
+                  개인과 공유 기록을
+                  <span class="text-slate-700 font-semibold">명확히 분리</span>
+                </p>
+                <p>우리만의 기록을 안전하게 보관</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- 자유로운 레이아웃 -->
+          <div class="glass p-8 relative overflow-hidden group md:col-span-2 md:col-start-2">
+            <div
+              class="absolute top-0 right-0 w-40 h-40 bg-teal-400/15 rounded-full blur-3xl group-hover:bg-teal-400/25 transition-all"
+            ></div>
+            <div class="relative">
+              <div class="text-5xl mb-6">🗂️</div>
+              <h3 class="min-h-[72px] text-2xl font-bold mb-4 text-teal-600 leading-snug">자유로운 레이아웃</h3>
+              <div class="space-y-3 text-sm text-slate-600 leading-relaxed">
+                <p>
+                  드래그 앤 드롭으로
+                  <span class="text-slate-700 font-semibold">자유롭게 배치</span>
+                </p>
+                <p>기록 목적에 맞게 구성 가능</p>
               </div>
             </div>
           </div>
 
           <!-- 기록의 맥락을 보존합니다 -->
-          <div class="glass p-8 relative overflow-hidden group">
+          <div class="glass p-8 relative overflow-hidden group md:col-span-2 md:col-start-4">
             <div
               class="absolute top-0 right-0 w-40 h-40 bg-teal-400/15 rounded-full blur-3xl group-hover:bg-teal-400/25 transition-all"
             ></div>
             <div class="relative">
               <div class="text-5xl mb-6">🧩</div>
-              <h3 class="text-2xl font-bold mb-4 text-teal-600">
+              <h3 class="min-h-[72px] text-2xl font-bold mb-4 text-teal-600 leading-snug">
                 기록의 맥락을
                 <br />
                 보존합니다
